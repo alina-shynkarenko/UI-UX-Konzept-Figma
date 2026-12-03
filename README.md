@@ -32,6 +32,3 @@ Das Projekt ist im Rahmen eines Figma-Kurses entstanden. Die verschiedenen Scree
 
 - Figma (praktische Erfahrung)
 
-## Meine Rolle
-
-Selbstständig umgesetzt, alle Screens und der gesamte Prototyp stammen von mir.
